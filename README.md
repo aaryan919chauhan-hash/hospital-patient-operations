@@ -2,8 +2,6 @@
 
 An interactive, chart-first Excel analytics dashboard designed to track hospital patient interactions, departmental workloads, SLA response thresholds, clinical communication styles, and patient sentiment across 100 structured clinical records.
 
-![Dashboard Preview](assets/dashboard-preview.png)
-
 ## Key Features
 
 * **Dynamic Multi-Filter Control Bar:** Filter the entire dashboard simultaneously by **Responsible Department**, **Quarter** (`Q1`–`Q4`), **Shift** (`Morning`, `Afternoon`, `Evening`), and **Priority Level** (`High`, `Medium`), or select `All` for full-dataset visibility.
